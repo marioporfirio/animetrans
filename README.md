@@ -22,7 +22,7 @@ O manual foi escrito para ser entregue a uma IA, que faz o trabalho. Você decid
 
 1. Escolha uma IA que trabalhe no seu computador, lendo arquivos e rodando programas. Uma conversa comum no navegador não basta.
 2. Crie uma pasta para o anime e ponha nela o vídeo do episódio.
-3. Baixe o [`index.html`](index.html) e salve na mesma pasta. Ele é o manual completo em um arquivo só e abre até sem internet.
+3. Baixe o [`manual-traducao-anime.md`](manual-traducao-anime.md), no botão do topo do site, e salve na mesma pasta. É o manual completo em texto, o formato mais leve para a IA ler.
 4. Abra a IA nessa pasta e cole a mensagem pronta que está na aba **Comece aqui** do site.
 
 Prefere só ler? O site funciona no computador e no celular.
